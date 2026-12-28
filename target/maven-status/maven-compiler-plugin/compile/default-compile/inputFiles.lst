@@ -1,8 +1,6 @@
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\config\ApplicationConfig.java
-C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\controller\ChamadoController.java
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\controller\ChamadoResource.java
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\controller\HealthResource.java
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\model\Chamado.java
-C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\model\StatusChamado.java
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\repository\ChamadoRepository.java
 C:\Projetos\helpdesk-java\src\main\java\br\com\helpdesk\service\ChamadoService.java

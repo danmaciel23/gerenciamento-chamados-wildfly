@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk - Chamados</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>HelpDesk</h1>
+    <span>Sistema de gerenciamento de chamados</span>
+</header>
+
+<main>
+    <section class="painel">
+
+        <div class="painel-topo">
+            <div>
+                <h2>Chamados</h2>
+                <p>Lista de chamados registrados no sistema.</p>
+            </div>
+
+            <button id="btnAtualizar">Atualizar lista</button>
+        </div>
+
+        <div class="informacoes">
+            <span id="totalChamados">Total de chamados: 0</span>
+            <span id="mensagem"></span>
+        </div>
+
+        <div class="tabela-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Título</th>
+                    <th>Solicitante</th>
+                    <th>Status</th>
+                    <th>Data de abertura</th>
+                </tr>
+                </thead>
+
+                <tbody id="listaChamados">
+                <tr>
+                    <td colspan="5">Carregando chamados...</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    HelpDesk Java - Projeto de gerenciamento de chamados
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
