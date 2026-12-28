@@ -1,0 +1,6 @@
+br\com\helpdesk\repository\ChamadoRepository.class
+br\com\helpdesk\controller\HealthResource.class
+br\com\helpdesk\model\Chamado.class
+br\com\helpdesk\service\ChamadoService.class
+br\com\helpdesk\controller\ChamadoResource.class
+br\com\helpdesk\config\ApplicationConfig.class
